@@ -3,8 +3,23 @@
   "version": "0.1.0",
   "description": "Flatten design tokens to Tailwind CSS v4 @theme output",
   "type": "module",
+  "main": "./bin/v4-sync.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gusgoooo/v4-sync.git"
+  },
+  "homepage": "https://github.com/Gusgoooo/v4-sync#readme",
+  "bugs": {
+    "url": "https://github.com/Gusgoooo/v4-sync/issues"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
   "bin": {
-    "v4-sync": "./bin/v4-sync.mjs"
+    "v4-sync": "bin/v4-sync.mjs"
   },
   "scripts": {
     "start": "node bin/v4-sync.mjs",
