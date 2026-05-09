@@ -1,0 +1,28 @@
+{
+  "name": "v4-sync",
+  "version": "0.1.0",
+  "description": "Flatten design tokens to Tailwind CSS v4 @theme output",
+  "type": "module",
+  "bin": {
+    "v4-sync": "./bin/v4-sync.mjs"
+  },
+  "scripts": {
+    "start": "node bin/v4-sync.mjs",
+    "v4-sync": "node bin/v4-sync.mjs"
+  },
+  "keywords": [
+    "tailwind",
+    "tailwindcss",
+    "design-tokens",
+    "css",
+    "v4"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  }
+}
